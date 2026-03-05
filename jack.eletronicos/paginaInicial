@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jack Eletronicos - Página Inicial</title>
+  <link href="paginainicial.css" rel="stylesheet">
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+  <header class="top-header">
+    <div class="logo">
+      <img src= "https://www.freepnglogos.com/uploads/apple-logo-png/apple-logo-png-index-content-uploads-10.png " >
+      <span>Jack Eletronicos</span>
+    </div>
+    <div class="search">
+      <input type="text" placeholder="Buscar...">
+      <button><i class="fa fa-search"></i></button>
+    </div>
+  </header>
+
+  <header class="nav-header">
+    <div class="menu"><i class="bx bx-menu"></i></div>
+    <nav>
+      <ul>
+        <li><a href="paginaInicial">Início</a></li>
+        <li><a href="listaprodutos.html">iphone</a></li>
+        <li><a href="listaipad.html">ipad</a></li>
+        <li><a href="listaapplewatch.html">applewatch</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="right">
+    <div class="cart">
+     <a href="carrinhodecompras.html"><i class= "bx bx-cart"></i><span id="cart-count">0</span> </div> <div> </a><a href="https://wa.me/5522991046515?text=gostaria%20de%20realizar%20uma%20compra%20! "> <i class="bx bxl-instagram"></i></a>
+    </div>
+  </header>
+
+
+  <section class="products">
+    <h2>Produtos em Destaque</h2>
+    <div class="product-list">
+    <div class="product">
+        <img src=" https://horizonplay.fbitsstatic.net/img/p/apple-watch-series-10-42-mm-preto-brilhante-pulseira-esportiva-preta-152238/338841.jpg?w=670&h=670&v=202506012130" alt="produto 1">
+        <h3>smartwatch relogio</h3>
+        <p class="price">R$ 2600</p>
+        <button onclick="addToCart('smartwatch relogio', 2600)">Adicionar ao Carrinho</button>
+
+      </div>
+      <div class="product">
+        <img src="https://images.kabum.com.br/produtos/fotos/sync_mirakl/647394/Fone-De-Ouvido-Sem-Fio-Apple-Airpods-4-Mxp63ll-Com-Usb-c-Charging-Case_1728921855_gg.jpg " alt="Produto 2">
+        <h3>airpods</h3>
+        <p class="price">R$2000</p>
+        <button onclick="addToCart('smartwatch relogio', 2600)">Adicionar ao Carrinho</button>
+
+      </div>
+      <div class="product">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5-H3ZMvk3ifmB01G4qs0ai8BrveYaI45sXQ&s "alt="Produto 3">
+        <h3>iphone 16 lacrado</h3>
+        <p class="price">R$ 5250</p>
+        <button onclick="addToCart('smartwatch relogio', 2600)">Adicionar ao Carrinho</button>
+
+      </div>
+      <div class="product">
+        <img src=" data:image/jpeg;base64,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 " alt="Produto 4">
+        <h3>carregador original</h3>
+        <p class="price">R$ 300</p>
+        <button onclick="addToCart('smartwatch relogio', 2600)">Adicionar ao Carrinho</button>
+
+      </div>
+      <div class="product">
+        <img src="data:image/jpeg;base64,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" alt="=produto 5" >
+        <h3>ipad 10</h3>
+        <p class="price">R$ 3000</p>
+        <button onclick="addToCart('ipad 10', 3000)">Adicionar ao Carrinho</button>
+
+      </div>
+    
+  </section>
+
+  <script>
+    const navHeader = document.querySelector('.nav-header');
+    navHeader.querySelector('.menu').addEventListener('click', () => {
+      navHeader.classList.toggle('open');
+    });
+    
+  let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+  function addToCart(name, price) {
+    cart.push({ name, price });
+    localStorage.setItem('cart', JSON.stringify(cart));
+    updateCartCount();
+    alert(`${name} foi adicionado ao carrinho!`);
+  }
+
+  function updateCartCount() {
+    const count = cart.length;
+    document.getElementById("cart-count").innerText = count;
+  }
+
+  // Atualizar contador ao carregar a página
+  window.onload = updateCartCount;
+
+
+  </script>
+</body>
+</html>

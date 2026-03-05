@@ -1,0 +1,156 @@
+
+ * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+    
+    .top-header {
+      display: flex; justify-content: space-between; align-items: center;
+     padding: 10px 20px; 
+     background-color: rgba(255, 255, 255, 0.8);
+      color: rgb(48, 109, 158);
+    }
+    .top-header .logo {
+      display: flex; align-items: center;
+    }
+    .top-header .logo img {
+      height: 50px;
+      margin-right: 10px;
+    }
+    .top-header .logo span {
+      font-size: 1.6rem; font-weight: bold;
+    }
+    .top-header .search {
+      position: relative;
+    }
+    .top-header input {
+      padding: 5px 10px; border-radius: 3px; border: none;
+    }
+    .top-header button {
+      position: absolute; right: 0; top: 0; bottom: 0;
+      background: #555; color: #ffffff; border: none; padding: 0 10px;
+      cursor: pointer;
+    }
+    .nav-header {
+      display: flex; justify-content: space-between; align-items: center;
+      background: #444; padding: 10px 20px; color: white;
+      position: relative; gap: 2px;
+    }
+    .nav-header .menu {
+      font: size 40px;; cursor:pointer;
+    }
+    
+    
+    .nav-header nav { display: none; }
+    .nav-header nav ul {
+      list-style: none; display: flex; gap: 15px;
+    }
+    .nav-header nav ul li a {
+      color: white; text-decoration: none;
+    }
+
+    /* Produtos em destaque */
+    .products { padding: 20px; }
+    .products h2 { margin-bottom: 15px; }
+    .product-list {
+      display: flex; gap: 20px; flex-wrap: wrap;
+    }
+    .product {
+      border: 1px solid #ddd; border-radius: 5px;
+      padding: 15px; width: calc(25% - 20px);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .product img { max-width: 100%; height: auto; }
+    .product .price {
+      color: green; font-size: 1.1em; margin-top: 10px;
+    }
+
+    /* Responsividade: menu responsivo e produtos adaptáveis */
+    @media (max-width: 768px) {
+      .nav-header nav {
+        position: absolute; top: 100%; left: 0; right: 0;
+        background: #555; display: none; flex-direction: column;
+      }
+      .nav-header nav ul { flex-direction: column; }
+      .nav-header.open nav { display: flex; }
+      .product { width: calc(50% - 20px); }
+    }
+    @media (max-width: 480px) {
+      .product { width: 100%; }
+    }
+    .nav-header {
+  display: flex;
+  justify-content: space-between;
+  align-items:center;
+  padding: 20px 50px;
+  font-size:30px;
+
+}
+:left.right {
+  display: flex;
+  align-items:center;
+  gap: 2px;
+}
+.cart a {
+  text-decoration: none;
+  color: #f0e5e5; /* cor do ícone */
+  font-size: 50px; /* tamanho do ícone */
+  transition: color 0.3s ease;
+}
+.cart {
+  position: relative; /* referência para o contador */
+}
+
+.cart i {
+  font-size: 28px;   /* tamanho do ícone */
+  color: #333;
+}
+
+/* contador posicionado no canto superior direito do ícone */
+#cart-count {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background: red;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 6px;
+  line-height: 1;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* joga pro lado direito */
+  gap: 2px; /* espaço entre elementos (se tiver mais de um) */
+}
+header {
+  display: flex;
+  justify-content: space-between; /* logo à esquerda, ícones à direita */
+  align-items: center;
+  padding: 10px 20px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+/* container dos ícones */
+.right {
+  display: flex;
+  align-items: center;
+}
+
+/* ícones sem espaço entre si */
+.right a {
+  text-decoration: none;
+  color: #f0e8e8;
+  font-size: 35px;
+  margin: 0;       /* remove margem */
+  padding: 0;      /* remove padding */
+  line-height: 1;  /* garante alinhamento */
+}
+
+.right a:hover {
+  color: #211ee9; /* cor no hover */
+}
+

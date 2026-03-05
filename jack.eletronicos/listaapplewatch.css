@@ -1,0 +1,96 @@
+<style>
+ * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+    
+    .top-header {
+      display: flex; justify-content: space-between; align-items: center;
+     padding: 10px 20px; 
+     background-color: rgba(255, 255, 255, 0.8);
+      color: rgb(48, 109, 158);
+    }
+    .top-header .logo {
+      display: flex; align-items: center;
+    }
+    .top-header .logo img {
+      height: 50px;
+      margin-right: 10px;
+    }
+    .top-header .logo span {
+      font-size: 1.6rem; font-weight: bold;
+    }
+    .top-header .search {
+      position: relative;
+    }
+    .top-header input {
+      padding: 5px 10px; border-radius: 3px; border: none;
+    }
+    .top-header button {
+      position: absolute; right: 0; top: 0; bottom: 0;
+      background: #555; color: #ffffff; border: none; padding: 0 10px;
+      cursor: pointer;
+    }
+    .nav-header {
+      display: flex; justify-content: space-between; align-items: center;
+      background: #444; padding: 10px 20px; color: white;
+      position: relative;
+    }
+    .nav-header .hamburger {
+      font-size: 1.5rem; cursor:pointer;
+    }
+    .nav-header nav { display: none; }
+    .nav-header nav ul {
+      list-style: none; display: flex; gap: 15px;
+    }
+    .nav-header nav ul li a {
+      color: white; text-decoration: none;
+    }
+
+    /* Produtos em destaque */
+    .products { padding: 20px; }
+    .products h2 { margin-bottom: 15px; }
+    .product-list {
+      display: flex; gap: 20px; flex-wrap: wrap;
+    }
+    .product {
+      border: 1px solid #ddd; border-radius: 5px;
+      padding: 15px; width: calc(25% - 20px);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .product img { max-width: 100%; height: auto; }
+    .product .price {
+      color: green; font-size: 1.1em; margin-top: 10px;
+    }
+
+    /* Responsividade: menu responsivo e produtos adaptáveis */
+    @media (max-width: 768px) {
+      .nav-header nav {
+        position: absolute; top: 100%; left: 0; right: 0;
+        background: #555; display: none; flex-direction: column;
+      }
+      .nav-header nav ul { flex-direction: column; }
+      .nav-header.open nav { display: flex; }
+      .product { width: calc(50% - 20px); }
+    }
+    @media (max-width: 480px) {
+      .product { width: 100%; }
+    }
+    .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 40px;
+            text-decoration: none;
+            color: #fff;
+            background: #1f3683;
+            padding: 10px 20px;
+            border-radius: 5px;
+            width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .back-link:hover {
+            background-color: #122256;
+        }
+ </style>
+
